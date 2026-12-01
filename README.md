@@ -1,6 +1,6 @@
-# Learn JavaScript, TypeScript & Playwright 
+# JavaScript, TypeScript & Playwright 
 
-![Learn JavaScript, TypeScript & Playwright: chapter by chapter, built for testers](assets/images/banner.png)
+![JavaScript, TypeScript & Playwright: chapter by chapter, built for testers](assets/images/banner.png)
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6%2B-yellow)
 ![Node.js](https://img.shields.io/badge/Node.js-18%2B-green)
